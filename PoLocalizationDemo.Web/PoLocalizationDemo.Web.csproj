@@ -10,4 +10,8 @@
     <PackageReference Include="OrchardCore.Localization.Core" Version="2.1.7" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\PoLocalizationDemo.Lib\PoLocalizationDemo.Lib.csproj" />
+  </ItemGroup>
+
 </Project>

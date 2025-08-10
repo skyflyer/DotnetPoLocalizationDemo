@@ -5,24 +5,32 @@ msgstr ""
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
-"Language: en\n"
+"Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.6\n"
 
+#. <p>Localized string: @T["Welcome"]</p>
+#: PoLocalizationDemo.Lib/Views/Demo/Index.cshtml:6
+#, fuzzy
+#| msgid "Welcome"
+msgctxt "Views.Demo.Index"
+msgid "Welcome"
+msgstr "Dobrodošli"
+
 #. ViewData["Message"] = T["Welcome from controller"];
-#: PoLocalizationDemo/Controllers/HomeController.cs:32
+#: PoLocalizationDemo.Web/Controllers/HomeController.cs:32
 #, fuzzy
 #| msgid "Welcome from controller"
-msgctxt "PoLocalizationDemo.Controllers.HomeController"
+msgctxt "PoLocalizationDemo.Web.Controllers.HomeController"
 msgid "Welcome from controller"
-msgstr "Welcome from controller (English)"
+msgstr "Dobrodošli iz kontrolerja"
 
 #. <h1 class="display-4">@T["Welcome"]</h1>
-#: PoLocalizationDemo/Views/Home/Index.cshtml:8
+#: PoLocalizationDemo.Web/Views/Home/Index.cshtml:8
 #, fuzzy
 #| msgid "Welcome"
 msgctxt "Views.Home.Index"
 msgid "Welcome"
-msgstr "Welcome (English)"
+msgstr "Dobrodošli"

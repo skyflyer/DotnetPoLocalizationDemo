@@ -1,4 +1,4 @@
-namespace PoLocalizationDemo.Models;
+namespace PoLocalizationDemo.Web.Models;
 
 public class ErrorViewModel
 {

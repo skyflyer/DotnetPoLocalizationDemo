@@ -1,9 +1,9 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Localization;
-using PoLocalizationDemo.Models;
+using PoLocalizationDemo.Web.Models;
 
-namespace PoLocalizationDemo.Controllers;
+namespace PoLocalizationDemo.Web.Controllers;
 
 public class HomeController : Controller
 {
