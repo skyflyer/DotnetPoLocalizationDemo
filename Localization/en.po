@@ -1,0 +1,5 @@
+msgid "Welcome"
+msgstr "Welcome (English)"
+
+msgid "Welcome from controller"
+msgstr "Welcome from controller (English)"

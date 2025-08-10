@@ -1,0 +1,5 @@
+msgid "Welcome"
+msgstr "Dobrodošli"
+
+msgid "Welcome from controller"
+msgstr "Dobrodošli iz kontrolerja"

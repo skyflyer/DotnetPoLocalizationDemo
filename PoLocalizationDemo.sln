@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PoLocalizationDemo", "PoLocalizationDemo.csproj", "{62610B9F-D7B6-10AE-F8D4-21DE324E4F2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62610B9F-D7B6-10AE-F8D4-21DE324E4F2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62610B9F-D7B6-10AE-F8D4-21DE324E4F2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62610B9F-D7B6-10AE-F8D4-21DE324E4F2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62610B9F-D7B6-10AE-F8D4-21DE324E4F2D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A2F57FAA-4457-42B0-8910-0CB074FB2694}
+	EndGlobalSection
+EndGlobal
