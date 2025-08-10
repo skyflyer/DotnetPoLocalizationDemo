@@ -1,0 +1,12 @@
+#: PoLocalizationDemo/Controllers/HomeController.cs:32
+#. ViewData["Message"] = T["Welcome from controller"];
+msgctxt "PoLocalizationDemo.Controllers.HomeController"
+msgid "Welcome from controller"
+msgstr ""
+
+#: PoLocalizationDemo/Views/Home/Index.cshtml:8
+#. <h1 class="display-4">@T["Welcome"]</h1>
+msgctxt "Views.Home.Index"
+msgid "Welcome"
+msgstr ""
+
